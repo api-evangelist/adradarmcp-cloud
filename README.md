@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ad Radar (AdRadar MCP) is a remote Model Context Protocol server that lets AI agents search the public Meta Ad Library and TikTok Creative Center Top Ads, classify sales angles, and compute a 0-100 Winning Score.
+AdRadar MCP is a Meta ads radar for AI agents, connecting Claude, ChatGPT, Cursor and any MCP client to the Meta Ad Library and TikTok Creative Center. It scans competitor ads, classifies sales angles, and provides a Winning Score from 0‑100 directly within the chat. Each scan costs $0.05, with pricing shown before charge, and three free scans are offered. Creative Center Top Ads, classify sales angles, and compute a 0-100 Winning Score.
 
 **Areas:** AdTech · Artificial Intelligence · Advertising · Meta · TikTok
 
@@ -74,7 +74,7 @@ Everything profiled for AdRadar is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [AdRadar MCP](https://apis.io/apis/adradarmcp-cloud/adradar-mcp/) — AdRadar MCP provides tools to search the public Meta Ad Library and TikTok Creative Center, classify ads, and check credit balance.
+- [AdRadar Ads API](https://apis.io/apis/adradarmcp-cloud/adradarmcp-cloud-ads-api/) — Meta Ad Library research, billed per call in USDC.
 
 ### Published properties
 
@@ -86,11 +86,23 @@ Model Context Protocol servers that expose the API to agents.
 
 - [adradarmcp-cloud-mcp.yml](https://apis.io/servers/adradarmcp-cloud/adradarmcp-cloud-mcp-yml/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AdRadar Agentic Access](https://apis.io/agentic-access/adradarmcp-cloud/adradarmcp-cloud-agentic-access/)
+
 #### Examples (1)
 
 Example requests and responses.
 
 - [AdRadar Mcp Tools](https://apis.io/examples/adradarmcp-cloud/adradarmcp-cloud-mcp-tools/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AdRadar API Rules](https://apis.io/rules/adradarmcp-cloud/adradarmcp-cloud-rules/)
 
 #### Security (2)
 
@@ -111,15 +123,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://adradarmcp.cloud/)
 - [Pricing](https://adradarmcp.cloud/en/pay)
+- [Support](https://adradarmcp.cloud/en/support)
+- [Terms of service](https://adradarmcp.cloud/en/terms)
 - [Privacy policy](https://adradarmcp.cloud/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 18.0** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 18.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -155,6 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 9.1** — Horizontal (data, software, accessibility, platform)
 
