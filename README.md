@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AdRadar MCP is a Meta ads radar for AI agents, connecting Claude, ChatGPT, Cursor and any MCP client to the Meta Ad Library and TikTok Creative Center. It scans competitor ads, classifies sales angles, and provides a Winning Score from 0‑100 directly within the chat. Each scan costs $0.05, with pricing shown before charge, and three free scans are offered. Creative Center Top Ads, classify sales angles, and compute a 0-100 Winning Score.
+Ad Radar (AdRadar MCP) is a remote Model Context Protocol server that lets AI agents search the public Meta Ad Library (Facebook and Instagram ads), classify sales angles, and compute a 0-100 Winning Score.
 
-**Areas:** AdTech · Artificial Intelligence · Advertising · Meta · TikTok
+**Areas:** AdTech · Artificial Intelligence · Advertising · Meta
 
 ## AdRadar on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for AdRadar is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [AdRadar Ads API](https://apis.io/apis/adradarmcp-cloud/adradarmcp-cloud-ads-api/) — Meta Ad Library research, billed per call in USDC.
+- [AdRadar MCP](https://apis.io/apis/adradarmcp-cloud/adradar-mcp/) — AdRadar MCP provides tools to search the public Meta Ad Library (Facebook and Instagram ads), classify ads, and check credit balance.
 
 ### Published properties
 
